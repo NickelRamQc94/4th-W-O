@@ -62,7 +62,7 @@ Le dépôt emploie parfois `λ‖u‖²` et parfois `λ²‖Lu‖²`. À échell
 
 Une note de la Ronde 4 affirme que la borne obtenue mode par mode avec la GSVD est directement une borne d’amplification euclidienne, indépendante du système. Cette conclusion est trop forte. Dans une écriture normalisée `A = U C X⁻¹`, `L = V S X⁻¹`, les coefficients filtrés dans les coordonnées généralisées sont `gᵢ = αᵢ/(αᵢ² + λ²βᵢ²)`. Mais la commande physique contient le facteur de changement de base `X` : l’opérateur complet est de la forme `X diag(gᵢ) U*`. Sa norme dépend donc aussi de `X`, et le choix d’échelle de `A`, `L` et `λ` compte.
 
-Même dans le calcul scalaire normalisé avec `α² + β² = 1`, le maximum écrit dans cette note n’est pas `1/(2λ)` pour tous les `λ`. Pour `0 < λ < 1/√2`, il vaut `1/(2λ√(1-λ²)`; pour `λ ≥ 1/√2`, le maximum sur `0 ≤ α ≤ 1` vaut `1`. Il faut donc retirer l’affirmation d’une borne GSVD universelle et calculer la norme du système réellement normalisé avant d’en tirer une conclusion.
+Même dans le calcul scalaire normalisé avec `α² + β² = 1`, le maximum écrit dans cette note n’est pas `1/(2λ)` pour tous les `λ`. Pour `0 < λ < 1/√2`, il vaut `1/(2λ√(1-λ²))`; pour `λ ≥ 1/√2`, le maximum sur `0 ≤ α ≤ 1` vaut `1`. Il faut donc retirer l’affirmation d’une borne GSVD universelle et calculer la norme du système réellement normalisé avant d’en tirer une conclusion.
 
 ## 2. Recalculs indépendants des nombres du dossier
 
