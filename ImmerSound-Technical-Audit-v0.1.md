@@ -16,31 +16,31 @@ Trois catégories doivent rester distinctes dans tous les futurs documents :
 
 À une fréquence `f`, on peut commencer par le modèle entrée-sortie :
 
-\[
+$$
 \mathbf y(f)=\mathbf H(f)\mathbf u(f)+\mathbf n(f)
-\]
+$$
 
 où `u` est la commande des actionneurs, `y` la réponse instrumentée, `H` la matrice de transfert du montage précis et `n` le bruit/les perturbations. `H` n’est pas une constante du fauteuil : elle dépend notamment du montage, de la charge, de la précharge, de la posture, du capteur et de la température. Elle doit être mesurée pour chaque configuration pertinente.
 
 Une formulation correcte du problème inverse régularisé est :
 
-\[
+$$
 \min_{\mathbf u}\;\|\mathbf W(\mathbf H\mathbf u-\mathbf r)\|_2^2
 +\lambda^2\|\mathbf L\mathbf u\|_2^2.
-\]
+$$
 
 Les équations normales sont :
 
-\[
+$$
 (\mathbf H^*\mathbf W^*\mathbf W\mathbf H+\lambda^2\mathbf L^*\mathbf L)\mathbf u
 =\mathbf H^*\mathbf W^*\mathbf W\mathbf r.
-\]
+$$
 
 Pour `λ > 0`, la solution est unique si et seulement si
 
-\[
+$$
 \ker(\mathbf W\mathbf H)\cap\ker(\mathbf L)=\{0\}.
-\]
+$$
 
 Avec `L = I`, la pénalité rend le problème unique. Avec un opérateur de différence ou une pénalité singulière, il faut vérifier le noyau commun. En pratique, résoudre le système ou employer une factorisation stable; ne pas calculer explicitement l’inverse de la matrice normale, qui peut aggraver le conditionnement.
 
@@ -50,9 +50,9 @@ Avec `L = I`, la pénalité rend le problème unique. Avec un opérateur de diff
 
 Si `L = I` et que `H` est décomposée en valeurs singulières `σᵢ`, le gain de reconstruction par mode est
 
-\[
+$$
 g_i=\frac{\sigma_i}{\sigma_i^2+\lambda^2}.
-\]
+$$
 
 Il vérifie `gᵢ ≤ 1/(2λ)` pour `λ > 0`. Cette borne s’applique à ce cas normalisé précis. Elle ne constitue pas une garantie de sécurité : son unité dépend de l’échelle de `H`, du choix de `W`, de `L` et de la normalisation de `r`.
 
@@ -91,9 +91,9 @@ Ce délai est celui de propagation dans l’air, pas celui du DSP, de l’action
 
 En reprenant exactement le modèle des notes (`Z₁ = Z₃ = 4,5×10⁷`, `Z₂ = 2400`, épaisseur `d = 10 mm`, vitesse `c₂ = 80 m/s`, incidence normale, impédances réelles), la transmission d’une interface est
 
-\[
+$$
 T_{12}=\frac{4Z_1Z_2}{(Z_1+Z_2)^2}=2,1331\times10^{-4}.
-\]
+$$
 
 Le produit naïf des deux interfaces vaut `4,5501×10⁻⁸`, soit `−73,42 dB`. Avec la matrice de transfert idéale de la couche, le calcul donne :
 
